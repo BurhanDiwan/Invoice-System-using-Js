@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Invoice Generator</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Invoice Generator</h1>
+
+<div class="input-section">
+
+<input type="text" id="name" placeholder="Item Name">
+
+<input type="number" id="qty" placeholder="Quantity">
+
+<input type="number" id="price" placeholder="Price">
+
+<input type="number" id="discount" placeholder="Discount %">
+
+<button id="addItem">Add Item</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Item</th>
+<th>Qty</th>
+<th>Price</th>
+<th>Discount</th>
+<th>Total</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="itemList"></tbody>
+
+</table>
+
+<div class="summary">
+
+<p>Subtotal : ₹ <span id="subtotal">0</span></p>
+
+<p>Total Discount : ₹ <span id="totalDiscount">0</span></p>
+
+<p>Tax (18%) : ₹ <span id="tax">0</span></p>
+
+<h2>Grand Total : ₹ <span id="grandTotal">0</span></h2>
+
+</div>
+
+<button id="reset">Reset Invoice</button>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
